@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <radialGradient id="spotBlue" cx="76%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#6382FF" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#F2B84B" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#07080C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="spotWarm" cx="22%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#F2B84B" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#07080C" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="basinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E3A68" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#1E2440" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0F1322" stop-opacity="0.88" />
+    </linearGradient>
+    <linearGradient id="realityStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="55%" stop-color="#F2B84B" />
+      <stop offset="100%" stop-color="#E5A230" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F2B84B" stop-opacity="0.18" />
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="360" rx="22" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Velvety Obsidian Studio Void -->
+    <rect width="1200" height="360" fill="#07080C" />
+    <rect width="1200" height="360" fill="url(#spotBlue)" />
+    <rect width="1200" height="360" fill="url(#spotWarm)" />
+
+    <!-- Subtle Coordinate Hairlines -->
+    <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+      <line x1="0" y1="72" x2="1200" y2="72" />
+      <line x1="0" y1="180" x2="1200" y2="180" />
+      <line x1="0" y1="288" x2="1200" y2="288" />
+      <line x1="640" y1="0" x2="640" y2="360" />
+      <line x1="920" y1="0" x2="920" y2="360" />
+    </g>
+
+    <!-- Right-Side Sculptural 3D Loss Basin Illustration -->
+    <g transform="translate(915, 198)">
+      <!-- Subtle Outer Studio Floor Ring -->
+      <ellipse cx="0" cy="48" rx="235" ry="96" stroke="#E2E8F0" stroke-opacity="0.08" stroke-width="1.2" />
+      <ellipse cx="0" cy="48" rx="185" ry="74" stroke="#E2E8F0" stroke-opacity="0.06" stroke-width="1" />
+
+      <!-- Topographic Basin Fill Shell -->
+      <path d="M -205 -24 C -190 92, 190 92, 205 -24 A 205 68 0 0 0 -205 -24 Z" fill="url(#basinGrad)" />
+
+      <!-- Concentric Elevation Contour Rings -->
+      <ellipse cx="0" cy="-24" rx="205" ry="68" stroke="#F2B84B" stroke-opacity="0.55" stroke-width="1.6" />
+      <ellipse cx="0" cy="-2" rx="164" ry="53" stroke="#F2B84B" stroke-opacity="0.34" stroke-width="1.2" />
+      <ellipse cx="0" cy="18" rx="122" ry="39" stroke="#E2E8F0" stroke-opacity="0.26" stroke-width="1.1" />
+      <ellipse cx="0" cy="36" rx="82" ry="25" stroke="#CBD5E1" stroke-opacity="0.22" stroke-width="1" />
+      <ellipse cx="0" cy="51" rx="44" ry="13" stroke="#CBD5E1" stroke-opacity="0.18" stroke-width="1" />
+
+      <!-- Subtle Vertical Basin Ribs -->
+      <g stroke="#E2E8F0" stroke-opacity="0.09" stroke-width="1">
+        <path d="M -205 -24 C -140 50, -55 62, 0 62" />
+        <path d="M 205 -24 C 140 50, 55 62, 0 62" />
+        <path d="M 0 -92 L 0 62" stroke-dasharray="3 5" />
+        <path d="M -145 -72 C -90 22, -35 58, 0 62" />
+        <path d="M 145 -72 C 90 22, 35 58, 0 62" />
+      </g>
+
+      <!-- Emerald Minimum Target Ring -->
+      <g transform="translate(0, 62)">
+        <ellipse cx="0" cy="0" rx="18" ry="6.5" stroke="#34D399" stroke-width="2" filter="url(#softGlow)" />
+        <circle cx="0" cy="0" r="2.8" fill="#34D399" />
+      </g>
+
+      <!-- Student's Flawed Hypothesis Ghost (Dashed Vermilion Arc) -->
+      <path d="M -154 -52 Q -78 12, 0 62" stroke="#FF4D2E" stroke-width="2.2" stroke-dasharray="6 5" opacity="0.92" />
+      <g transform="translate(-52, 26)">
+        <polygon points="0,-10 9,-3 6,9 -6,9 -9,-3" stroke="#FF4D2E" stroke-width="1.6" fill="#FF4D2E" fill-opacity="0.18" />
+        <circle cx="0" cy="0" r="2" fill="#FF4D2E" />
+      </g>
+
+      <!-- Reality Trajectory (Tungsten Gold Overshoot -> Explosion) -->
+      <path d="M -154 -52 C -80 -10, 48 64, 108 16 C 148 -18, 128 -68, 178 -98" stroke="url(#realityStroke)" stroke-width="2.6" stroke-linecap="round" filter="url(#softGlow)" />
+
+      <!-- Start Orb -->
+      <circle cx="-154" cy="-52" r="6" fill="#FFFDF8" stroke="#F2B84B" stroke-width="2" />
+
+      <!-- Diverging Reality Orb + Sparks -->
+      <g transform="translate(178, -98)">
+        <circle cx="0" cy="0" r="14" stroke="#FF4D2E" stroke-opacity="0.38" stroke-width="1.4" />
+        <circle cx="0" cy="0" r="7.5" fill="#FF4D2E" filter="url(#softGlow)" />
+        <circle cx="-2" cy="-2" r="2.4" fill="#FFE4DC" />
+        <line x1="-18" y1="-10" x2="-26" y2="-16" stroke="#FF4D2E" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+        <line x1="15" y1="-12" x2="24" y2="-20" stroke="#F2B84B" stroke-width="1.4" stroke-linecap="round" opacity="0.8" />
+        <line x1="18" y1="8" x2="27" y2="12" stroke="#FF4D2E" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+      </g>
+
+      <!-- Minimal Floating Telemetry Micro-Pills -->
+      <g transform="translate(-212, -138)">
+        <rect width="166" height="28" rx="8" fill="#12141C" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" />
+        <circle cx="14" cy="14" r="3.5" fill="#FF4D2E" />
+        <text x="26" y="18" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#F5F5F7" letter-spacing="0.4">η = 1.15 · DIVERGED</text>
+      </g>
+
+      <g transform="translate(46, 86)">
+        <rect width="128" height="24" rx="7" fill="#12141C" fill-opacity="0.86" stroke="#34D399" stroke-opacity="0.42" stroke-width="1" />
+        <circle cx="12" cy="12" r="2.8" fill="#34D399" />
+        <text x="22" y="16" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" font-weight="500" fill="#34D399">min · L(0,0)</text>
+      </g>
+    </g>
+
+    <!-- Left Editorial Identity Block -->
+    <g transform="translate(64, 54)">
+      <!-- Eyebrow Badge -->
+      <rect x="0" y="0" width="276" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+      <circle cx="15" cy="13" r="3" fill="#34D399" />
+      <text x="27" y="17" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" font-weight="500" fill="#9CA3B5" letter-spacing="1.4">CONSTRUCTED 2026 · 3D STUDIO</text>
+
+      <!-- Custom FaultlineMark + Wordmark -->
+      <g transform="translate(0, 56)">
+        <svg x="0" y="2" width="46" height="46" viewBox="0 0 64 64" fill="none">
+          <rect width="64" height="64" rx="14" fill="#11131B" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2" />
+          <path d="M18 16H46V26L34 32L24 38L18 48V16Z" stroke="#F5F5F7" stroke-width="3.2" stroke-linejoin="round" />
+          <path d="M46 31V48H27L35 37L46 31Z" stroke="#F5F5F7" stroke-width="3.2" stroke-linejoin="round" />
+          <path d="M14 43L27 35L37 29L50 21" stroke="#FF4D2E" stroke-width="3.5" stroke-linecap="round" />
+        </svg>
+        <text x="62" y="42" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="48" font-weight="700" fill="#F5F5F7" letter-spacing="1.2">FAULTLINE</text>
+        <text x="336" y="42" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="30" font-weight="600" fill="#FF4D2E">3D</text>
+      </g>
+
+      <!-- Headline & Tagline -->
+      <text x="0" y="146" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="25" font-weight="600" fill="#F5F5F7" letter-spacing="-0.5">See where your intuition breaks.</text>
+      <text x="0" y="178" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#9CA3B5">
+        <tspan x="0" dy="0">Predict outcomes, watch flawed mental models diverge against reality in 3D,</tspan>
+        <tspan x="0" dy="22">break the governing rules live, and repair conceptual mastery.</tspan>
+      </text>
+
+      <!-- Bottom Tech Pills -->
+      <g transform="translate(0, 232)" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="500">
+        <rect x="0" y="0" width="84" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11" />
+        <text x="42" y="17" text-anchor="middle" fill="#F5F5F7">React 19</text>
+
+        <rect x="94" y="0" width="108" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11" />
+        <text x="148" y="17" text-anchor="middle" fill="#F2B84B">Three.js / R3F</text>
+
+        <rect x="212" y="0" width="96" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11" />
+        <text x="260" y="17" text-anchor="middle" fill="#F5F5F7">TypeScript</text>
+
+        <rect x="318" y="0" width="122" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11" />
+        <text x="379" y="17" text-anchor="middle" fill="#34D399">Gemini 3 Flash</text>
+
+        <rect x="450" y="0" width="114" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.11" />
+        <text x="507" y="17" text-anchor="middle" fill="#9CA3B5">Offline Engine</text>
+      </g>
+    </g>
+
+    <!-- Crisp Glass Rim Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.25" stroke="url(#borderGlow)" stroke-width="1.5" />
+  </g>
+</svg>

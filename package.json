@@ -1,0 +1,48 @@
+{
+  "name": "faultline-3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Diagnostic & Counterfactual 3D Learning Studio — predict, watch flawed mental models diverge in 3D, break the governing laws live, and repair understanding.",
+  "license": "MIT",
+  "author": "Md Zaid Ahmed <zaidyahmed78@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zaidycodes/faultline3d.git"
+  },
+  "keywords": [
+    "threejs",
+    "react-three-fiber",
+    "education",
+    "learning-science",
+    "interactive-3d",
+    "gemini",
+    "vite",
+    "tailwindcss"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5176",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 5176",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.0",
+    "@react-three/fiber": "^9.0.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.175.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.175.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.8.0",
+    "vite": "^6.3.0"
+  }
+}

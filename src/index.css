@@ -1,0 +1,313 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ============================================================
+   THEME A — OBSIDIAN LIQUID-GLASS (DEFAULT · Vision Pro × Spline)
+   ============================================================ */
+:root,
+[data-theme="obsidian"] {
+  color-scheme: dark;
+  --bg-void: #07080c;
+  --bg-spotlight:
+    radial-gradient(circle at 42% 48%, rgba(99, 130, 255, 0.14) 0%, rgba(242, 184, 75, 0.055) 36%, rgba(7, 8, 12, 0) 70%);
+  --glass-bg: rgba(18, 20, 28, 0.56);
+  --glass-bar-bg: rgba(10, 12, 18, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 20px 50px rgba(0, 0, 0, 0.55);
+  --surface-bg: rgba(255, 255, 255, 0.045);
+  --surface-hover: rgba(255, 255, 255, 0.08);
+  --surface-border: rgba(255, 255, 255, 0.09);
+  --divider: rgba(255, 255, 255, 0.11);
+  --text-primary: #f5f5f7;
+  --text-secondary: #9ca3b5;
+  --text-muted: #686e80;
+  --cta-bg: #ffffff;
+  --cta-hover: #eceef4;
+  --cta-text: #08080a;
+  --accent-reality: #f2b84b;
+  --accent-ghost: #ff4d2e;
+  --accent-verified: #34d399;
+  --slider-track: rgba(255, 255, 255, 0.15);
+  --slider-thumb-border: #07080c;
+  --modal-backdrop: rgba(4, 5, 10, 0.76);
+  --input-bg: rgba(255, 255, 255, 0.045);
+  --code-bg: rgba(255, 255, 255, 0.09);
+}
+
+/* ============================================================
+   THEME B — WARM DAYLIGHT MUSEUM (Brilliant.org × Apple Studio)
+   ============================================================ */
+[data-theme="daylight"] {
+  color-scheme: light;
+  --bg-void: #f5f4ef;
+  --bg-spotlight:
+    radial-gradient(circle at 42% 46%, #ffffff 0%, #f5f4ef 52%, #e8e5dc 100%);
+  --glass-bg: rgba(255, 255, 255, 0.86);
+  --glass-bar-bg: rgba(255, 255, 255, 0.82);
+  --glass-border: rgba(15, 23, 42, 0.09);
+  --glass-shadow: 0 12px 36px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --surface-bg: rgba(15, 23, 42, 0.035);
+  --surface-hover: rgba(15, 23, 42, 0.065);
+  --surface-border: rgba(15, 23, 42, 0.085);
+  --divider: rgba(15, 23, 42, 0.1);
+  --text-primary: #111216;
+  --text-secondary: #5a5f6d;
+  --text-muted: #848996;
+  --cta-bg: #111216;
+  --cta-hover: #24262e;
+  --cta-text: #ffffff;
+  --accent-reality: #2563eb;
+  --accent-ghost: #e63928;
+  --accent-verified: #059669;
+  --slider-track: rgba(15, 23, 42, 0.14);
+  --slider-thumb-border: #ffffff;
+  --modal-backdrop: rgba(15, 23, 42, 0.36);
+  --input-bg: rgba(255, 255, 255, 0.92);
+  --code-bg: rgba(15, 23, 42, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.28s ease, color 0.2s ease;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Liquid-Glass Instrument Surfaces (theme-reactive) */
+.instrument-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(28px) saturate(140%);
+  -webkit-backdrop-filter: blur(28px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  color: var(--text-primary);
+}
+
+.instrument-bar {
+  background: var(--glass-bar-bg);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border-color: var(--glass-border);
+  color: var(--text-primary);
+}
+
+.instrument-surface {
+  background: var(--surface-bg);
+  border: 1px solid var(--surface-border);
+  color: var(--text-primary);
+}
+
+.primary-cta {
+  background: var(--cta-bg);
+  color: var(--cta-text);
+  transition: background-color 0.15s ease, transform 0.12s ease;
+}
+.primary-cta:hover:not(:disabled) {
+  background: var(--cta-hover);
+  transform: translateY(-0.5px);
+}
+
+/* Ensure hover utilities on Tailwind custom classes work across themes */
+.t-primary { color: var(--text-primary); }
+.t-secondary { color: var(--text-secondary); }
+.t-muted { color: var(--text-muted); }
+.t-reality { color: var(--accent-reality); }
+.t-ghost { color: var(--accent-ghost); }
+.t-verified { color: var(--accent-verified); }
+.hover\:t-primary:hover { color: var(--text-primary); }
+
+/* Force clean theme ink inheritance on nested Tailwind slate/bone helpers */
+[data-theme="daylight"] .text-\[\#F4F3EE\],
+[data-theme="daylight"] .text-\[\#E4E3DE\],
+[data-theme="daylight"] .text-white {
+  color: #111216;
+}
+[data-theme="daylight"] .primary-cta,
+[data-theme="daylight"] .primary-cta span,
+[data-theme="daylight"] .bg-\[\#FF4D2E\],
+[data-theme="daylight"] .bg-\[\#34D399\] {
+  color: #ffffff;
+}
+[data-theme="daylight"] .text-\[\#8E8E98\],
+[data-theme="daylight"] .text-\[\#C8C8D0\] {
+  color: #5a5f6d;
+}
+[data-theme="daylight"] .text-\[\#5A5A64\] {
+  color: #7c8190;
+}
+[data-theme="daylight"] .bg-\[\#17171B\],
+[data-theme="daylight"] .bg-\[\#17171B\]\/65,
+[data-theme="daylight"] .bg-\[\#141418\],
+[data-theme="daylight"] .bg-\[\#0B0B0D\],
+[data-theme="daylight"] .bg-\[\#0B0B0D\]\/60 {
+  background-color: rgba(15, 23, 42, 0.045);
+}
+[data-theme="daylight"] .bg-\[\#1C1C21\]\/70,
+[data-theme="daylight"] .bg-\[\#1C1C21\] {
+  background-color: rgba(15, 23, 42, 0.08);
+}
+[data-theme="daylight"] .bg-\[\#1E1210\] {
+  background-color: #fef2f2;
+}
+[data-theme="daylight"] .bg-\[\#1C1810\] {
+  background-color: #eff6ff;
+}
+[data-theme="daylight"] .bg-\[\#101C17\] {
+  background-color: #ecfdf5;
+}
+[data-theme="daylight"] .bg-\[\#FF4D2E\]\/14,
+[data-theme="daylight"] .bg-\[\#FF4D2E\]\/15,
+[data-theme="daylight"] .bg-\[\#FF4D2E\]\/12 {
+  background-color: rgba(230, 57, 40, 0.1);
+}
+[data-theme="daylight"] .bg-\[\#222228\] {
+  background-color: rgba(15, 23, 42, 0.09);
+}
+[data-theme="daylight"] .primary-cta,
+[data-theme="daylight"] .primary-cta:hover {
+  background-color: #111216;
+  color: #ffffff;
+}
+[data-theme="daylight"] .hover\:t-primary:hover {
+  color: #111216;
+}
+[data-theme="daylight"] .hover\:border-white\/\[0\.18\]:hover,
+[data-theme="daylight"] .hover\:border-white\/\[0\.22\]:hover,
+[data-theme="daylight"] .hover\:border-white\/\[0\.25\]:hover {
+  border-color: rgba(15, 23, 42, 0.24);
+}
+[data-theme="daylight"] .bg-\[\#F4F3EE\] {
+  background-color: #111216;
+  color: #ffffff;
+}
+[data-theme="daylight"] .text-\[\#08080A\] {
+  color: #ffffff;
+}
+[data-theme="daylight"] .border-white\/\[0\.07\],
+[data-theme="daylight"] .border-white\/\[0\.08\],
+[data-theme="daylight"] .border-white\/\[0\.09\],
+[data-theme="daylight"] .border-white\/\[0\.1\],
+[data-theme="daylight"] .border-white\/\[0\.11\],
+[data-theme="daylight"] .border-white\/\[0\.12\] {
+  border-color: rgba(15, 23, 42, 0.1);
+}
+[data-theme="daylight"] .bg-white\/\[0\.07\],
+[data-theme="daylight"] .bg-white\/\[0\.08\],
+[data-theme="daylight"] .bg-white\/\[0\.09\],
+[data-theme="daylight"] .bg-white\/\[0\.1\],
+[data-theme="daylight"] .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.08);
+}
+[data-theme="daylight"] .bg-white\/\[0\.055\] {
+  background-color: rgba(37, 99, 235, 0.08);
+}
+[data-theme="daylight"] .border-l-\[\#F4F3EE\] {
+  border-left-color: #2563eb;
+}
+[data-theme="daylight"] .text-\[\#E5B454\] {
+  color: #2563eb;
+}
+[data-theme="daylight"] .text-\[\#FF4D2E\] {
+  color: #e63928;
+}
+[data-theme="daylight"] .text-\[\#34D399\] {
+  color: #059669;
+}
+
+input,
+textarea,
+pre,
+code,
+.selectable {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+}
+
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--slider-track);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 14px;
+  border-radius: 4px;
+  background: var(--slider-color, var(--text-primary));
+  border: 1.5px solid var(--slider-thumb-border);
+  transition: transform 0.12s ease;
+}
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 12px;
+  height: 14px;
+  border-radius: 4px;
+  background: var(--slider-color, var(--text-primary));
+  border: 1.5px solid var(--slider-thumb-border);
+}
+
+@keyframes pulse-vermilion {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 77, 46, 0.45); }
+  50% { box-shadow: 0 0 0 5px rgba(255, 77, 46, 0); }
+}
+
+@keyframes led-ring {
+  0%, 100% { transform: scale(1); opacity: 0.55; }
+  50% { transform: scale(1.9); opacity: 0; }
+}
+
+@keyframes fade-slide-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flow-dash {
+  to { stroke-dashoffset: -20; }
+}
+
+.node-pulse-fault { animation: pulse-vermilion 2s ease-in-out infinite; }
+.led-pulse-ring { animation: led-ring 2.8s ease-out infinite; }
+.animate-fade-in { animation: fade-slide-in 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.edge-flow { stroke-dasharray: 3 5; animation: flow-dash 1.4s linear infinite; }
